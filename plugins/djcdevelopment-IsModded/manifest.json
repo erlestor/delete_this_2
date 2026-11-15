@@ -1,0 +1,11 @@
+{
+  "namespace": "djcdevelopment",
+  "name": "IsModded",
+  "description": "Restore Steam achievement progression with BepInEx on Valheim 1.0-1.0.21. Preserves vanilla cheat and official bypass logic while ignoring Game.isModded.",
+  "version_number": "1.0.8",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ],
+  "website_url": "https://github.com/djcdevelopment/ismodded",
+  "FullName": "djcdevelopment-IsModded"
+}

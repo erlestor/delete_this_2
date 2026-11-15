@@ -1,0 +1,7 @@
+﻿{
+  "name": "EquipGearWhileRunning",
+  "description": "A requested mod, equip a weapon/armor from the hotbar while running.",
+  "version_number": "1.0.1",
+  "website_url": "",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2333"]
+}

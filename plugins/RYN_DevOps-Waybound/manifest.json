@@ -1,0 +1,7 @@
+{
+  "name": "Waybound",
+  "version_number": "0.2.0",
+  "website_url": "",
+  "description": "Shared exploration, synced map pins, player colors and a map legend. Install on the dedicated server and every client. No chams.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2350", "ValheimModding-Jotunn-2.30.2"]
+}

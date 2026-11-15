@@ -1,0 +1,2 @@
+# X nos pontos e pontos excluidos por conta. Os pontos em si ficam no .vcmap.
+mundo	1382490820

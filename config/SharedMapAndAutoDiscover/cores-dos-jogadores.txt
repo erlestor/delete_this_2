@@ -1,0 +1,2 @@
+# conta	cor (0 = red, blue, yellow, purple, orange, cyan, pink, green, white, black)	personagem
+Steam_76561198114235989	0	Guahrym
