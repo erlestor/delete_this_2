@@ -208,6 +208,10 @@ Open it with the gear on the character tabs or `F7` (on a fresh install most fea
 
 - **Search** above the tabs looks through every setting of every tab, mod and add-on at once (any words, any order, matches lit up, a counter on each tab); the tabs are grouped with icons and the long lists are split into sections with sub items in the sidebar.
 - **Debug** has its own tab for the frame timings, cell numbers, the diagnostic log and the old *nocost shows only the current station's recipes* behaviour (`[Debug] NoCostStations`).
+<<<<<<< HEAD
+=======
+- **Fault log**: when a part of the mod fails (an error, a part that switched itself off, a part that could not load after a game update, a method of the game or of another mod that the mod replaces and that changed) a short card names it and a small red badge appears above the version text in dev and preview builds, or at the bottom right in release builds; click it or open F7 → *Fault log* to read the details and copy a report for Discord (`[Interface] FaultBadge` hides the badge).
+>>>>>>> a0933a2 (s)
 - Mods that add a slot to the equipment doll have a switch in their card to show or hide it (`[Slots] Quiver`, `Backpack`, `Rings`, `Necklace`, `FingerRing`); hiding a slot takes what is worn in it off into the inventory.
 - **Language** picker with flags, the translator's name and how much of the file is translated.
 - Inventory size, food / action / key slot counts, the wallet, trash confirmation, crafting-from-chests ranges and trails, compass pins, map zoom, status-effect side, minimap on/off, all hotkeys (rebindable in place), and a debug mode with the mod's own timings on screen and in the log.
@@ -391,6 +395,10 @@ so a server cannot verify it. It stops anyone installing this mod and helping th
 | `[Mods] BackpackCraft` | crafting (and building from chests) also uses the materials in the worn Adventure Backpacks backpack |
 | `[Mods] QuiverHud` / `BowsBeforeHoesQuiverHud` / `SrWindow` / `SrXpBar` / `SlsStars` / `PovTasks` / `PovTasksSide` | arrow slots of a worn quiver on the HUD; Skills Reworked window and XP bar; Star Level System stars; Path of Valheiman tasks card and its place |
 | `[Debug] DebugLog` / `NoCostStations` | write the diagnostic lines to the BepInEx log; the nocost cheat lists only the recipes of the current station |
+<<<<<<< HEAD
+=======
+| `[Interface] FaultBadge` | show the red badge while the fault log has entries |
+>>>>>>> a0933a2 (s)
 | `[Server] AllowChestPreview` / `AllowHoverTimers` | server rules for the chest and grave preview and for the times and progress in the hover text |
 | `[Server] AllowCompass` / `AllowClock` | server rules for the compass strip and for the time and wind card |
 | `[Server] AllowRecycle` / `MaxRecycleRate` / `RecycleOwnStationOnly` / `AllowRecycleUnknownRecipes` | server rules for the SeneaL Recycle add-on: allowed at all, the most materials it may give back, recycling only at the item's own station, items with unknown recipes |
@@ -477,6 +485,11 @@ Measured with the built-in debug mode at 2560×1440, ~230 FPS, with every recipe
 
 The full history is in `CHANGELOG.md`. Recent releases:
 
+<<<<<<< HEAD
+=======
+- **1.2.10** — Verified build-menu navigation on Valheim 1.0.31 and updated its compatibility fingerprint. Improved chest resource counts and compass updates, and protected wallet and mod-slot saves.
+- **1.2.9** — Fault log and compatibility checks with a badge that opens the report immediately in the main menu. Restored the Esc menu and F2 statistics on Valheim 1.0.30. The fault badge sits above the build version in dev and preview or in the bottom-right corner in release, and other mods’ errors have their own section in the log. Updated the fault log’s compatibility baseline for Valheim 1.0.30 so reviewed game changes no longer trigger a warning at every launch.
+>>>>>>> a0933a2 (s)
 - **1.2.8** — Crowds of creatures no longer leak text materials or garbage (smoother Plains fights); a chest window moved in the HUD editor slides in with the inventory; the hairstyle and beard pictures hold still; Epic Loot's own result and augment windows are visible again with its native table; worn armour upgraded at the forge of potential stays worn in AzuEPI cells; inventory items can be used on the crosshair target (ZenUseItem supported); GrindstoneSkills' skill book in the mod's skills window; compass pins in the visible arc, bigger and growing; icons on status notifications and middle-of-screen messages in the feed; smooth window resizing and global size up to 200%; text edge opacity and windows; HUD auto backup before F7 element changes.
 - **1.2.7** — Path of Valheiman: bag rows and food cells can come from the mod's settings (`[Mods] PovOwnSlots`); settings that do nothing while Path of Valheiman's equipment system manages the inventory (bag rows, quick, action and key slots, purse) are greyed out with the reason.
 - **1.2.6** — Epic Loot 0.15: its Storage tab, Set Etch and Set Extract and the texts of the enchanting table in the mod's window; Path of Valheiman's equipment system is always drawn by the mod; the doll lays out extra slots in groups.

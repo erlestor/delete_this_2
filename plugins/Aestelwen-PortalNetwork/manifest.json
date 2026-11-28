@@ -1,10 +1,18 @@
 {
   "name": "PortalNetwork",
+<<<<<<< HEAD
   "description": "Teleport to any portal through a map interface without tag linking. Builders choose whether a portal is public or private.",
   "version_number": "0.5.0",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
     "ValheimModding-Jotunn-2.30.2"
+=======
+  "description": "Teleport to any portal through a map interface without tag linking. Search, group and rename portals, travel home or back with a key, and keep portals public or private.",
+  "version_number": "1.0.0",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.30.3"
+>>>>>>> a0933a2 (s)
   ],
   "website_url": "https://github.com/javidahmed64592/Valheim-PortalNetwork"
 }

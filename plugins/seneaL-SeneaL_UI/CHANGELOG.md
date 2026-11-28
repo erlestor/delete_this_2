@@ -1,5 +1,22 @@
 # Changelog
 
+<<<<<<< HEAD
+=======
+## 1.2.10
+
+* Verified build-menu navigation on Valheim 1.0.31 and updated its compatibility fingerprint.
+* Fixed: A failed save restores the full wallet. Unreadable mod-slot data survives the next save, and slot identifiers with punctuation keep distinct cells.
+* Improved: Chest crafting reuses the counts of unchanged containers. The compass reuses pin distances and keeps its scale still when only a player marker moves. Enemy bars reuse mutation labels.
+
+## 1.2.9
+
+* New: Fault log: when a part of SeneaL UI fails (an error in the mod, a part that could not be loaded after a game update, or a game method the mod replaces that the new game version changed), a short card names it and a small red badge appears above the version text in dev and preview builds, or at the bottom right in release builds. Click the badge with the cursor visible, or open F7 → *Fault log*, to see what failed and copy a report for Discord; the failed part falls back to the game's own interface and the rest keeps working. The badge can be switched off (`[Interface] FaultBadge`). At start the mod also checks every method of the game and of the other mods it hooks deeply (Epic Loot, Valheim Enchantment System, VNEI) against the versions it was made for and lists the changed ones there. Parts that switch themselves off, for example when another mod changed what SeneaL UI relies on, are listed too. Errors of SeneaL API and the add-ons go into the log too.
+* Fixed: The fault badge opens its report immediately in the main menu.
+* Fixed: Valheim 1.0.30: restored the Esc menu and F2 statistics after the game split the network and performance panels.
+* Fixed: Updated the fault log’s compatibility baseline for Valheim 1.0.30 so reviewed game changes no longer trigger a warning at every launch.
+* Improved: The fault badge sits above the build version in dev and preview, or in the bottom-right corner in release. Errors from other mods have their own section in the fault log.
+
+>>>>>>> a0933a2 (s)
 ## 1.2.8
 
 * New: GrindstoneSkills: the skills window in the mod's style gets GrindstoneSkills' skill book: the selected skill's page sits next to the list (its lines, milestones and perks, with tooltips on the gold terms), and the list sorts by default / name / level with GrindstoneSkills' own sort. F7 → *Mods* → GrindstoneSkills → *Skills window* (`[Mods] GrindstoneSkillsWindow`) switches to the game's window with the mod's own book.

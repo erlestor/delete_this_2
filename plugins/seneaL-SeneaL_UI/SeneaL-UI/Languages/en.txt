@@ -1919,3 +1919,35 @@ OptTextEdgeWindows = Text shadow / outline in the windows too
 Hint.OptTextEdgeWindows = The inventory, crafting and chest windows get the same shadow or outline on their text, for bright daylight.
 OptStatusIconNames = Effect names above the icons
 Hint.OptStatusIconNames = With the status effects drawn as icons, each icon gets the effect's name in small letters above it.
+<<<<<<< HEAD
+=======
+TabFaults = Fault log
+SecFaults = Fault log
+SecFaultList = Recorded faults
+OptFaultBadge = Warning badge at the screen edge
+Hint.OptFaultBadge = While the log has entries, a red badge appears above the build version in dev and preview or in the bottom-right corner in release. Click it with the cursor visible to open this page.
+OptFaultCopy = Copy a report for Discord
+Hint.OptFaultCopy = Copies the mod and game versions and every entry with its details. Paste it into a message to the author.
+OptFaultClear = Clear the log
+Hint.OptFaultClear = Removes the entries and hides the badge until the next fault. A part that failed stays off until the game restarts.
+FaultCopyBtn = Copy
+FaultClearBtn = Clear
+FaultNone = No faults: every part of the mod loaded and runs.
+FaultCount = Faults: {0}
+FaultWhat = A part that failed falls back to the game's own interface; the rest of the mod keeps working.
+FaultVanillaRun = Checking the game and mod methods the mod replaces...
+FaultVanillaOk = Game and mod check: {0} replaced methods of the game and other mods match the versions the mod was made for.
+FaultVanillaBad = Game and mod check: {0} of {1} replaced methods of the game and other mods changed in the installed versions. The mod still replaces them, so these parts may behave differently.
+FaultTitle = SeneaL UI: a part of the mod failed
+FaultMenuBody = In game, open F7 > Fault log for the details and a copyable report.
+FaultKindPatch = Not loaded
+FaultKindChanged = Game method changed
+FaultKindError = Error
+FaultMore = and {0} more
+FaultHintClick = Click the badge to open the fault log
+FaultHintKey = Details: F7 > Fault log
+FaultCopied = Copied
+FaultKindOff = Switched off
+
+SecFaultExternal =Other mod errors
+>>>>>>> a0933a2 (s)

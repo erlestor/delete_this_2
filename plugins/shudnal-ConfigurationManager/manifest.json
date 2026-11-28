@@ -1,6 +1,10 @@
 {
     "name":  "ConfigurationManager",
+<<<<<<< HEAD
     "version_number":  "1.1.27",
+=======
+    "version_number":  "1.1.28",
+>>>>>>> a0933a2 (s)
     "website_url":  "https://github.com/shudnal/ConfigurationManager",
     "description":  "Localized, recolored, refined. Split view mode. Config files editor. Setting edit window. Changed values are highlighted. Prevent user input or pause the game while window is open. Window scale depends on game scale.",
     "dependencies":  [

@@ -1919,3 +1919,35 @@ OptTextEdgeWindows =
 Hint.OptTextEdgeWindows =
 OptStatusIconNames =
 Hint.OptStatusIconNames =
+<<<<<<< HEAD
+=======
+TabFaults =
+SecFaults =
+SecFaultList =
+OptFaultBadge =
+Hint.OptFaultBadge =
+OptFaultCopy =
+Hint.OptFaultCopy =
+OptFaultClear =
+Hint.OptFaultClear =
+FaultCopyBtn =
+FaultClearBtn =
+FaultNone =
+FaultCount =
+FaultWhat =
+FaultVanillaRun =
+FaultVanillaOk =
+FaultVanillaBad =
+FaultTitle =
+FaultMenuBody =
+FaultKindPatch =
+FaultKindChanged =
+FaultKindError =
+FaultMore =
+FaultHintClick =
+FaultHintKey =
+FaultCopied =
+FaultKindOff =
+
+SecFaultExternal =
+>>>>>>> a0933a2 (s)

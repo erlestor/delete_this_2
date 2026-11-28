@@ -1,3 +1,9 @@
+<<<<<<< HEAD
+=======
+# 1.1.28
+* Fixed the game remaining paused after closing Configuration Manager with Jotunn installed.
+
+>>>>>>> a0933a2 (s)
 # 1.1.27
 * Added display-only keyboard shortcut formats: original BepInEx, modifiers first, and descriptive text
 * Reworked numeric range inputs to select existing values on focus and apply completed numbers on Enter or when focus leaves the field
